@@ -1,44 +1,58 @@
-![A Japanese dragon and tiger in neon-accented ink artwork, framing STABGOBLIN — AMRIT.](./dragon-tiger.png)
+![Dragon and tiger banner](https://raw.githubusercontent.com/stabgoblin/stabgoblin/main/assets/dragon-tiger.png)
 
-<p align="center">
-  <b>Problem solving · Games · Low-level curiosity</b><br><br>
-  <a href="https://stabgoblin.github.io">Blog</a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/stabgoblin?tab=repositories">Projects</a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/stabgoblin/My_CP_Resources">Problem-solving notes</a>
-</p>
+<div align="center">
 
----
+### 🐉 Puzzles • Games • C/C++ • Low-level curiosity 🐅
 
-### Hey, I'm Amrit.
+I like solving problems, playing games, and making things that help me understand how computers work.
 
-I love puzzles, solving problems, and playing games—especially when I get to make them too. **C and C++** are my languages of choice. I'm curious about what happens underneath the abstractions, and I want to explore more low-level programming.
+[![Blog](https://img.shields.io/badge/Read_my_blog-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://stabgoblin.github.io)
+[![Projects](https://img.shields.io/badge/Explore_projects-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/stabgoblin?tab=repositories)
+[![Say Thanks](https://img.shields.io/badge/Say_Thanks-e11d48?style=for-the-badge&logo=heart&logoColor=white)](https://saythanks.io/to/stabgoblin)
 
-**On my learning list:** Rust, and a deeper understanding of how software works close to the machine.
-
-### The workshop
-
-| Project | Inside | Tools |
-| :--- | :--- | :--- |
-| [**Hyper_typing**](https://github.com/stabgoblin/Hyper_typing) | A multiplayer typing game. A little competition, a lot of keystrokes. | Python · Pygame · Sockets |
-| [**MemoryBlink**](https://github.com/stabgoblin/MemoryBlink) | A Simon Says-style Android game with three difficulty modes, high scores, and haptic feedback. | Kotlin · Jetpack Compose |
-| [**myls**](https://github.com/stabgoblin/myls) | Exploring the basic functionality of the Unix `ls` command by building it in C. | C |
-| [**Snake-game**](https://github.com/stabgoblin/Snake-game) | Learning raylib through a classic game, following a tutorial and adding my own features. | C · raylib |
-
-### What keeps me curious
-
-- **Puzzles & problem solving** — finding the idea that makes a hard problem click.
-- **Playing & making games** — both sides of the screen.
-- **Low-level programming** — exploring what the abstractions hide.
-- **Rust** — a language I want to learn next.
-
-### The puzzle shelf
-
-[**Competitive programming snippets**](https://github.com/stabgoblin/My_CP_Resources) · [**Project Euler solutions**](https://github.com/stabgoblin/my_projecteuler_solutions) · [**Code worth keeping**](https://github.com/stabgoblin/hot_code)
-
-I also keep a [**technical blog ↗**](https://stabgoblin.github.io).
+</div>
 
 ---
 
-<p align="center"><sub>One more puzzle. One more game. One more idea to build.</sub></p>
+### 👋 About me
+
+- 🧩 I love puzzles and problem solving.
+- 🎮 I enjoy both playing and making games.
+- 💻 C and C++ are my favorite languages.
+- ⚙️ I'm interested in low-level programming and exploring what happens under the hood.
+- 🦀 Rust is next on my learning list.
+
+### 🛠️ Things I've built
+
+| Project | What it is |
+| :--- | :--- |
+| [**Hyper_typing**](https://github.com/stabgoblin/Hyper_typing) | A multiplayer typing game built with Python, Pygame, and sockets. |
+| [**MemoryBlink**](https://github.com/stabgoblin/MemoryBlink) | A Simon Says-style Android memory game built with Kotlin and Jetpack Compose. |
+| [**myls**](https://github.com/stabgoblin/myls) | My take on the basic functionality of `ls`, written in C. |
+| [**Snake-game**](https://github.com/stabgoblin/Snake-game) | A raylib game I made while learning C game development. |
+
+### 🧩 Problem-solving shelf
+
+[![C++ snippets](https://img.shields.io/badge/C%2B%2B_snippets-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://github.com/stabgoblin/My_CP_Resources)
+[![Project Euler](https://img.shields.io/badge/Project_Euler-222222?style=flat-square)](https://github.com/stabgoblin/my_projecteuler_solutions)
+[![Memorable code](https://img.shields.io/badge/Memorable_code-334155?style=flat-square)](https://github.com/stabgoblin/hot_code)
+
+### 📊 GitHub stats
+
+<div align="center">
+
+![Amrit's GitHub stats](https://github-readme-stats.vercel.app/api?username=stabgoblin&show_icons=true&hide_border=true&theme=tokyonight)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stabgoblin&layout=compact&hide_border=true&theme=tokyonight)
+
+</div>
+
+---
+
+<div align="center">
+
+**One more puzzle. One more game. One more thing to build.**
+
+[🌐 Blog](https://stabgoblin.github.io) · [💻 GitHub](https://github.com/stabgoblin) · [💖 Say Thanks](https://saythanks.io/to/stabgoblin)
+
+</div>
