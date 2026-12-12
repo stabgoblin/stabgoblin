@@ -1,4 +1,4 @@
-![Dragon and tiger banner](https://raw.githubusercontent.com/stabgoblin/stabgoblin/main/assets/dragon-tiger.png)
+![Dragon and tiger banner](https://raw.githubusercontent.com/stabgoblin/stabgoblin/main/dragon-tiger.png)
 
 <div align="center">
 
