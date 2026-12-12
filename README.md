@@ -1,4 +1,4 @@
-![A Japanese dragon and tiger in neon-accented ink artwork, framing STABGOBLIN — AMRIT.](assets/dragon-tiger.png)
+![A Japanese dragon and tiger in neon-accented ink artwork, framing STABGOBLIN — AMRIT.](./dragon-tiger.png)
 
 <p align="center">
   <b>Problem solving · Games · Low-level curiosity</b><br><br>
